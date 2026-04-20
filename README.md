@@ -18,7 +18,7 @@ Services proposés :
 
 Des solutions fiables, évolutives et adaptées aux besoins des entreprises sont proposées.
 
-Contact : [mageazilim@outlook.com](mailto:mageazilim@outlook.com)
+Contact : [mageyazilim@outlook.com](mailto:mageyazilim@outlook.com)
 
 ------------------
 
@@ -42,7 +42,7 @@ Diensten:
 
 Er worden professionele, schaalbare en onderhoudsvriendelijke oplossingen aangeboden.
 
-Contact: [mageazilim@outlook.com](mailto:mageazilim@outlook.com)
+Contact : [mageyazilim@outlook.com](mailto:mageyazilim@outlook.com)
 
 
 -------------------
@@ -67,4 +67,4 @@ Services include:
 
 Professional, scalable, and enterprise-ready solutions are provided.
 
-Contact: [mageazilim@outlook.com](mailto:mageazilim@outlook.com)
+Contact : [mageyazilim@outlook.com](mailto:mageyazilim@outlook.com)
